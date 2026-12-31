@@ -11,7 +11,63 @@
 <link rel="stylesheet" href="exhibition.css"><link rel="stylesheet" href="../silk/type-c.css">
 <script src="text.js" defer></script>
 <script src="../silk/audio.js?v=2"></script><script src="theatre.js?v=music1" defer></script>
-<link rel="preload" href="../silk/river-scroll.png" as="image" fetchpriority="high"></head>
+<link rel="preload" href="../silk/river-scroll.png" as="image" fetchpriority="high"><style>
+/* The final cue appears only when the next chapter becomes available. */
+#actions button[data-direct="honglou"] {
+  position:relative; isolation:isolate;
+  min-height:44px; padding:.38em .9em; margin-block:.35em;
+  border:1px solid #e5bd76; border-radius:3px;
+  background:#38261470; color:#ffe5ab;
+  text-decoration:none; box-shadow:inset 0 0 10px #f6c16516;
+  transition:background .25s,color .25s,box-shadow .25s;
+}
+#actions button[data-direct="honglou"]:is(:hover,:focus-visible) {
+  background:#efcf94; color:#352312; box-shadow:0 0 18px #f8cd7b4d;
+}
+#actions button[data-direct="honglou"]:focus-visible {outline:2px solid #ffedc0;outline-offset:4px}
+#actions [data-direct="honglou"]::before,
+#actions [data-direct="honglou"]::after {
+  content:"";position:absolute;pointer-events:none;right:0;top:0;
+}
+#actions [data-direct="honglou"]::before {
+  width:4.6em;height:2.4em;translate:22% -77%;
+  background:url(../silk/wings/wing3.png) right bottom/1.95em auto no-repeat,
+    url(../silk/wings/wing1.png) left top/1.34em auto no-repeat;
+  filter:drop-shadow(0 2px 3px #271807a8);
+}
+@media (max-width:760px) and (orientation:portrait) {
+  #actions button[data-direct="honglou"] {margin-top:1.4em}
+  #actions [data-direct="honglou"]::before {translate:45% -60%}
+}
+@media (prefers-reduced-motion:no-preference) {
+  body:not(.reduced,.paused):not(:has(#reduce:checked)) #actions [data-direct="honglou"]::before {
+    animation:arrive-at-gate 2.2s ease-out both,flutter-at-gate 4s 2.2s ease-in-out infinite;
+  }
+  body:not(.reduced,.paused):not(:has(#reduce:checked)) #actions [data-direct="honglou"]::after {
+    width:3px;height:3px;right:0;top:0;opacity:0;
+    background:#f9da89;box-shadow:8px -14px #ffdc76,17px -8px 2px #ffdc76,
+      22px 7px #ffeba2,11px 15px 1px #ffda66,-14px -13px #ffedb0,
+      28px -17px #f2c774,-23px -7px 1px #ffdf70,18px 23px 2px #ffefb2;
+    animation:gold-leaf 2.9s 1.15s ease-out 3;
+  }
+}
+@keyframes arrive-at-gate {
+  0%{transform:translate(0,-3.5em) rotate(-30deg);opacity:0}
+  30%{transform:translate(1em,-2.4em) rotate(16deg);opacity:1}
+  62%{transform:translate(-1.5em,-1.5em) rotate(-27deg)}
+  100%{transform:rotate(0)}
+}
+@keyframes flutter-at-gate {
+  0%,28%,100%{transform:rotate(0)}
+  12%{transform:translateY(-5px) scaleX(.65) rotate(12deg)}
+}
+@keyframes gold-leaf {
+  0%{opacity:0;transform:translateY(-15px) scale(.3)}
+  23%{opacity:1}
+  100%{opacity:0;transform:translateY(17px) scale(1.35) rotate(35deg)}
+}
+</style>
+</head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
 <defs>
