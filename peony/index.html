@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1716">
+<meta name="description" content="随杜丽娘两入花园，读汤显祖《牡丹亭》中的〈惊梦〉与〈寻梦〉。文学中的女性，从《诗经》到《红楼梦》。">
+<title>春色与梦痕 · 牡丹亭</title>
+<link rel="preload" href="art/mirror.webp" as="image" fetchpriority="high">
+<link rel="preload" href="art/song.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="exhibition.css"><link rel="stylesheet" href="../silk/type-c.css">
+<script src="text.js" defer></script>
+<script src="../silk/audio.js?v=2"></script><script src="theatre.js?v=music1" defer></script>
+<link rel="preload" href="../silk/river-scroll.png" as="image" fetchpriority="high"></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<defs>
+<symbol id="peony" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.43" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 40C14 38 8 32 8 25 3 23 1 16 3 13c4-1 8 0 11 2C13 8 20 6 24 2c4 4 10 6 10 13 3-2 7-3 11-2 2 5-1 11-6 13-1 8-7 12-15 14Z"/>
+<path d="M8 25c5 0 11 4 16 15 3-9 8-14 15-14M5 32c4 7 11 9 19 8 6 2 14-1 19-8M13 15c4 2 7 6 8 9m14-9c-4 2-6 5-8 9M9 18c0 5 4 6 7 7 3 1 7 5 8 10 2-7 6-9 10-11 3-1 5-4 5-6M24 26c-6-6-5-10 0-16 5 6 6 10 0 16Z"/>
+</g></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M6 3.7v16.6L20 12Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M5.6 4h4.1v16H5.6zm8.7 0h4.1v16h-4.1z"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M5 5v14M19 5 8 12l11 7Z"/></symbol>
+<symbol id="next-icon" viewBox="0 0 24 24"><path d="M19 5v14M5 5l11 7-11 7Z"/></symbol>
+<symbol id="audio" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3ZM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M2 9h4l5-4v14l-5-4H2Zm13 0 6 6m0-6-6 6"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M3 9V4h6m6 0h6v5M3 15v5h6m6 0h6v-5"/></symbol>
+<symbol id="unfull" viewBox="0 0 24 24"><path d="M9 3v6H3m18 0h-6V3M3 15h6v6m6 0v-6h6"/></symbol>
+<symbol id="tune" viewBox="0 0 24 24"><path d="M2 6h4m4 0h12M2 12h12m4 0h4M2 18h6m4 0h10"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></symbol>
+<symbol id="close-icon" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></symbol>
+<symbol id="repeat" viewBox="0 0 24 24"><path d="M5 8a8.5 8.5 0 1 1-.7 7M4 3v6h6"/></symbol>
+</defs></svg>
+<div id="hall" class="cover">
+<div class="backdrop" aria-hidden="true"><div id="air"></div><div id="opening"></div><canvas id="dust"></canvas></div>
+<main id="stage">
+<div id="painting" role="img" aria-label="杜丽娘对着菱花镜，抬手整理鬓边的花钿。"><div id="matte"></div><div id="detail"></div></div>
+<section class="prologue" id="hero">
+<div class="overtitle"><i></i>汤显祖<span>《牡丹亭》</span><b></b>第十出</div>
+<h1>春色与梦痕<span class="stamp" aria-hidden="true">情</span></h1>
+<button id="firstLine" class="first-line" aria-label="细读杜丽娘〔绕池游〕">梦回莺啭，乱煞年光遍。<br>人立小庭深院。</button>
+<button class="entry" id="enter"><span class="round-play"><svg><use href="#play"/></svg></span>随她入园</button>
+</section>
+<section id="caption" hidden aria-label="当前一幕"><div id="slip"></div><div id="actions"></div></section>
+</main>
+<header>
+<div class="brand"><svg aria-hidden="true"><use href="#peony"/></svg><span>文学中的女性</span></div>
+<nav class="acts" aria-label="选择出目"><button id="act0" aria-current="page">惊梦</button><button id="act1">寻梦</button></nav>
+<nav class="library" aria-label="细读"><button id="themes">按主题读</button><span></span><button id="read">读全文</button></nav>
+</header>
+<footer>
+<div class="transport">
+<button id="previous" class="ic" title="上一镜" aria-label="上一镜"><svg><use href="#prev"/></svg></button>
+<button id="playback" class="ic" title="播放" aria-label="播放"><svg><use href="#play"/></svg></button>
+<button id="next" class="ic" title="下一镜" aria-label="下一镜"><svg><use href="#next-icon"/></svg></button>
+</div>
+<div id="timeline"><div class="rail"><div id="now"></div><input type="range" id="seek" min="0" max="60" step="0.1" value="0" aria-label="本出进度"></div><nav id="episodes" aria-label="选择小节"></nav></div>
+<div class="tools">
+<button id="sound" class="ic" aria-label="静音" title="静音" aria-pressed="true"><svg><use href="#audio"/></svg></button>
+<button id="settings" class="ic" aria-label="观展设置" title="观展设置" aria-expanded="false" aria-controls="prefs"><svg><use href="#tune"/></svg></button>
+<button id="fs" class="ic" aria-label="全屏" title="全屏"><svg><use href="#full"/></svg></button>
+</div>
+<div id="prefs" hidden>
+<div class="option-head"><span>观展设置</span><button class="ic" id="closePrefs" aria-label="关闭设置"><svg><use href="#close-icon"/></svg></button></div>
+<label>显示字幕<input id="words" type="checkbox" checked></label>
+<label>减少动态效果<input id="reduce" type="checkbox"></label>
+<label>每节结束时暂停<input id="manual" type="checkbox"></label>
+<button id="replay"><svg aria-hidden="true"><use href="#repeat"/></svg>重看本出</button>
+<p>空格键播放或暂停，左右方向键换镜，Esc 键收起。</p>
+</div>
+</footer>
+<div class="sr" aria-live="polite" id="status"></div>
+</div>
+<dialog id="paper" aria-labelledby="paperName">
+<div class="paper-top"><span id="paperName"></span><button class="ic" id="close" aria-label="收起细读"><svg><use href="#close-icon"/></svg></button></div>
+<div id="folio" tabindex="0"></div><div class="paper-foot"><button id="backRead" hidden>上篇</button><button id="backScene">回到这一幕</button></div>
+</dialog>
+<audio loop preload="none" id="music" src="art/chamber.mp3"></audio><audio loop preload="none" id="birds" src="art/birds.mp3"></audio>
+<noscript>请开启浏览器的 JavaScript 功能，进入《春色与梦痕》互动展。</noscript>
+<script src="../tour.js?v=river4" data-room="2"></script><a hidden id="toHonglou" href="../honglou/index.html">走进潇湘馆</a><script defer src="../silk/wings.js?v=river1" data-chapter="2"></script></body></html>
