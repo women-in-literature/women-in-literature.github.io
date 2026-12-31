@@ -1,0 +1,214 @@
+:root{--wine:#972e1e;--line:#966e485c;--ink:#22272c}
+body{color:var(--ink);background:#f6edde;font-family:song,STSong,'Songti SC',serif}
+#garden{display:grid;grid-template-rows:auto 1fr auto;gap:0;min-height:max(100svh,630px);padding:0 4.5vw;position:relative;isolation:isolate;background:radial-gradient(ellipse at left,#fcf5e8,transparent 72%),#f5ead7}
+#garden:after{position:absolute;inset:0;content:'';z-index:-2;background:url(landscape.webp) 25% 5% / 240% auto;opacity:.08;filter:grayscale(1);mix-blend-mode:multiply}
+#garden header,#garden nav,.headnav{display:flex;align-items:center}
+#garden header{padding:18px 0;border-bottom:1px solid var(--line);font-size:clamp(13px,1.13vw,22px);letter-spacing:.13em;gap:14px}
+#garden .seal{background:#a83520;outline:1px solid #fff0d3bd;outline-offset:-3px;border-radius:1px}
+.headnav{margin-left:auto;gap:1.45em}
+.headnav button+button{border-left:1px solid var(--line);padding-left:1.45em}
+#garden .intro{align-self:center;max-width:none;width:49%;padding:4vh 0}
+#garden .kicker{color:var(--wine);font-size:clamp(14px,1.2vw,22px);letter-spacing:.16em}
+.kicker:after{content:'';display:inline-block;margin-left:18px;width:50px;border-top:1px solid currentColor;vertical-align:middle}
+#garden h1{font-size:7.12vw;line-height:1.26;letter-spacing:.015em;white-space:nowrap;margin:1.1vw 0 .4vw;color:#181e29}
+#garden h2{font-size:2.4vw;letter-spacing:.06em}
+#garden .intro p{max-width:99%;line-height:1.8;font-size:clamp(17px,1.56vw,29px);margin:3vh 0 4vh}
+#garden .intro p:before{content:'';display:block;width:42px;border-top:1px solid var(--line);margin-bottom:2.8vh}
+.start-link a{background:#a02b1d;color:#fff5da;font-size:clamp(18px,1.48vw,28px);display:inline-block;padding:.48em 1.35em;letter-spacing:.1em;outline:1px solid #fff9e045;outline-offset:-4px;transition:background .3s}
+.start-link a:hover,.start-link a:focus-visible{background:#6c251b}
+#garden nav{border-top:1px solid var(--line);gap:0;padding:1.3vh 0 2.3vh;width:82%;justify-content:space-between}
+#garden nav a{font-size:clamp(15px,1.34vw,26px);padding:.45em .7em;letter-spacing:.1em;white-space:nowrap}
+#garden nav b{font-size:.84em;margin-right:.85em;font-weight:400;letter-spacing:.04em}
+#garden nav a:first-child{color:var(--wine)}
+#garden nav a:first-child:before{content:'●';font-size:.55em;margin-right:1em;vertical-align:middle}
+
+
+@media(max-aspect-ratio:1.22),(max-width:750px){
+#garden{min-height:100svh;display:flex;justify-content:flex-start;padding:0 5vw 14px}
+#garden header{gap:8px;font-size:12px;letter-spacing:0;padding:15px 0}
+.headnav{gap:10px}.headnav button+button{padding-left:10px}
+#garden .intro{width:100%;padding:4vh 0 0;margin-bottom:0;text-align:left}
+#garden h1{font-size:clamp(38px,12.5vw,86px);margin-top:10px}
+#garden h2{font-size:clamp(19px,5vw,36px)}
+#garden .intro p{font-size:clamp(16px,3.8vw,22px);margin:17px 0 19px}
+#garden .intro p:before{display:none}.start-link a{font-size:16px}
+#garden nav{display:grid;grid-template-columns:1fr 1fr;width:100%;padding-top:6px;gap:0}
+#garden nav a{font-size:clamp(14px,3.4vw,21px);padding:9px 0;text-align:center}
+#garden nav a:first-child:before{display:none}
+}
+@media(max-width:540px){.headnav button:first-child{display:none}.headnav button+button{border:0}.seal{font-size:12px!important}}
+#garden{grid-template-columns:minmax(0,1fr);align-items:stretch}
+#garden header{width:100%;justify-content:flex-start;height:auto}
+#garden nav{width:100%;align-self:end;z-index:1;background:none}
+#garden .intro{justify-self:start}
+#garden h1{font-family:STSong,'Songti SC',song,serif;font-weight:500}
+#garden .start-link a{box-shadow:none}
+#garden .headnav button{font-size:inherit}
+#garden .intro p {max-width:none}
+#garden .intro h2{max-width:none;white-space:nowrap}
+#garden nav a{background:transparent}
+#garden nav a:hover,#garden nav a:focus-visible{color:var(--wine);text-decoration:underline;text-underline-offset:.35em}
+@media(min-aspect-ratio:2/1){#garden .intro{padding:25px 0}}
+@media(max-aspect-ratio:1.22),(max-width:750px){
+ #garden .intro{max-width:100%;width:100%}
+ #garden nav{order:8}
+ #garden .intro p{margin:14px 0;line-height:1.76}
+ #garden .headnav button:first-child{display:inline;padding:0}
+ #garden header{letter-spacing:0;gap:6px;font-size:clamp(11px,2.9vw,15px)}
+ #garden .headnav{gap:8px}
+ #garden .headnav button+button{padding-left:0}
+}
+@media(max-width:370px){#garden .headnav button:first-child{display:none}}
+@media(min-aspect-ratio:1.221) and (min-width:751px){
+ #garden nav{height:auto;min-height:9.5svh;padding:1.4vh 0;align-items:center}
+}
+#garden nav a:hover{color:#992d1f}
+#garden h1{font-size:min(7vw,13vh)}
+@media(max-aspect-ratio:1.22),(max-width:750px){#garden h1{font-size:min(12.8vw,85px)}#garden nav b{margin-right:.5em}}
+ 
+@media(max-aspect-ratio:1.22),(max-width:750px){
+ #garden header{order:0}
+ #garden .intro{order:2;padding:clamp(16px,3.6svh,40px) 0 0;position:relative}
+ #garden nav{order:4;margin-top:6px;padding:5px 0;min-height:0}
+ #garden .headnav{gap:5px}
+}
+@media(max-width:340px){#garden nav a{letter-spacing:0}}
+
+/* 同心扇面：一格宽 1000，扇钉位于 (500,603.109)。 */
+#garden .album{
+  position:absolute;right:0;bottom:max(9.5%,66px);width:min(62vw,110svh);
+  aspect-ratio:1000/745;isolation:isolate;z-index:0;overflow:hidden;
+}
+#garden .intro{position:relative;z-index:1;pointer-events:none}
+#garden .intro a{pointer-events:auto}
+.album .fan{position:absolute;bottom:0;right:0;display:block;width:100%;height:auto}
+.album .lady{position:absolute;bottom:-1%;right:-3.5%;width:48%;height:auto;pointer-events:none}
+.fan .creases{opacity:.13}
+.fan .sweep,.fan .leading-fold{
+  transform-box:view-box;transform-origin:50% 603.109px;
+  animation:spread 1.65s cubic-bezier(.42,.04,.22,1) both;
+}
+@keyframes spread{from{transform:rotate(56deg)}to{transform:rotate(-56deg)}}
+.fan .leading-fold{transform:rotate(0);animation-name:edge}
+@keyframes edge{from{transform:rotate(112deg)}to{transform:rotate(0)}}
+.to-boat{
+  position:absolute;display:block;left:31%;bottom:19%;translate:-50% 50%;width:17%;height:8%;
+  z-index:3;animation:land .46s ease-out 1.23s backwards;
+}
+@keyframes land{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.to-boat:focus-visible{animation:none}
+.to-boat i{display:block;width:13px;height:13px;background:#fff5d9;box-shadow:0 0 0 3px #a43223;border-radius:50%;position:absolute;bottom:0;left:calc(50% - 6.5px)}
+.to-boat span{position:absolute;top:calc(100% + 19px);left:50%;transform:translateX(-50%);background:#fcf4e2ed;color:#4a271c;font-size:clamp(14px,1.2vw,22px);padding:0 .5em;letter-spacing:.13em;white-space:nowrap}
+.to-boat span:before{content:'';position:absolute;top:-19px;height:19px;left:50%;width:1px;background:#ae3222}
+.to-boat:is(:hover,:focus-visible) span{color:#a53121}
+@media(max-aspect-ratio:1.22),(max-width:750px){
+ #garden .album{position:relative;order:3;width:98vw;margin:auto -5vw 0 auto;bottom:auto;flex:0 0 auto}
+ .to-boat{min-height:36px}
+ .to-boat span{top:calc(100% + 10px);font-size:12px;letter-spacing:.04em}
+ .to-boat span:before{height:10px;top:-10px}
+ .to-boat i{height:8px;width:8px;box-shadow:0 0 0 2px #a43223}
+}
+@media(prefers-reduced-motion:reduce){
+ .fan .sweep,.fan .leading-fold,.to-boat{animation:none}
+}
+
+/* 展扇在题字下面展开，人物在绢面前面，底栏独立可点。 */
+@media(min-aspect-ratio:1.221) and (min-width:751px){
+  #garden{overflow:hidden}
+  #garden .album{
+    inset:0; width:100%;height:100%;aspect-ratio:auto;
+    overflow:hidden;pointer-events:none;
+  }
+  #garden .fan{
+    width:min(103vw,185svh);
+    left:max(25.4vw,calc(52vw - 50svh));right:auto;
+    bottom:-.6%;opacity:.93;
+  }
+  #garden .lady{
+    width:min(49vw,78svh);bottom:max(9.5%,66px);right:-.4%;
+    transform:translateY(24%);max-height:none;
+    clip-path:inset(0 0 24% 0);
+  }
+  #garden .to-boat{
+    pointer-events:auto;left:calc(max(25.4vw,52vw - 50svh) + min(31.93vw,57.35svh));
+    bottom:calc(min(10.3vw,18.5svh) - .6%);width:min(15vw,27svh);height:9%;
+  }
+  #garden header,#garden nav{position:relative;z-index:2}
+  #garden .headnav{margin-right:clamp(0px,calc(98svh - 40vw),27vw)}
+  #garden .intro{width:49%}
+  #garden .intro .ink-title{filter:drop-shadow(0 0 4px #f6edd972)}
+  #garden .intro h2{font-size:clamp(18px,2.15vw,48px)}
+  #garden nav {width:100%}
+  #garden .to-boat span{top:calc(100% + 10px)}
+  #garden .to-boat span:before{height:10px;top:-10px}
+}
+@media(max-aspect-ratio:1.22),(max-width:750px){
+  #garden .album{width:100vw;margin:auto -5vw 0;aspect-ratio:1000/773}
+  #garden .fan{width:132%;left:0;right:auto;bottom:0}
+  #garden .lady{width:54%;right:-3%;bottom:-10%}
+  #garden .to-boat{left:41%;bottom:17%;width:22%}
+}
+
+#garden .to-boat span{display:none}
+#garden .to-boat{height:clamp(44px,6vw,96px)}
+#garden .to-boat i{bottom:42%;height:9px;width:9px;left:calc(50% - 4.5px);box-shadow:0 0 0 2px #a43223}
+#garden .to-boat:is(:focus-visible,:hover) i{box-shadow:0 0 0 2px #a43223,0 0 0 7px #fff4db80}
+@media(min-aspect-ratio:1.221) and (min-width:751px){
+ #garden .to-boat{bottom:calc(min(11.84vw,21.27svh) - .6%)}
+ #garden .fan{bottom:-1%}
+ #garden nav{background:linear-gradient(90deg,transparent 24%,#f5ead7db 42%,#f5ead7e0 79%,transparent)}
+}
+@media(max-aspect-ratio:1.22),(max-width:750px){
+ #garden .album{margin-block-start:clamp(12px,4svh,46px)}
+ #garden .to-boat{bottom:20%;min-height:44px}
+ #garden .to-boat i{width:7px;height:7px;left:calc(50% - 3.5px)}
+}
+
+/* 船头停蝶，键盘聚焦保留轮廓。 */
+#garden .to-boat i{visibility:hidden}
+#garden .to-boat:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+@media(min-aspect-ratio:1.221) and (min-width:751px){
+ #garden .headnav{margin-right:clamp(0px,calc(84svh - 31vw),27vw)}
+ #garden .album .fan{pointer-events:none}
+}
+
+/* 四张透明图共用同一张画布，以文字中心为定位点。 */
+#garden nav a{position:relative;isolation:isolate}
+#garden nav a:nth-child(1){--portrait:url(preview-1.png);--anchor:11%}
+#garden nav a:nth-child(2){--portrait:url(preview-2.png);--anchor:36.6%}
+#garden nav a:nth-child(3){--portrait:url(preview-3.png);--anchor:63.2%}
+#garden nav a:nth-child(4){--portrait:url(preview-4.png);--anchor:89.6%}
+#garden nav a::after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:min(100vw,206svh);aspect-ratio:2880/1405;
+  left:50%;bottom:calc(50% - min(2.6vw,5.36svh));
+  transform:translateX(calc(-1 * var(--anchor)));
+  background:var(--portrait) center/contain no-repeat;
+  mask-image:linear-gradient(to bottom,#000 87%,#0007 92%,transparent 98%);
+  opacity:0;
+}
+#garden nav a:focus-visible::after{opacity:1}
+@media (hover:hover) {
+  #garden nav a:hover::after{opacity:1}
+  #garden nav:has(a:hover) a:focus-visible:not(:hover)::after{opacity:0}
+}
+@media (prefers-reduced-motion:no-preference){
+  #garden nav a:is(:hover,:focus-visible)::after{transition:opacity .24s ease-out}
+}
+@media (max-aspect-ratio:1.22),(max-width:750px){
+  #garden .kicker{display:block;font-size:clamp(11px,2.8vw,15px);letter-spacing:.07em}
+  #garden .kicker::after{width:7vw;margin-left:8px}
+  #garden nav a::after{width:min(154vw,110svh);bottom:calc(50% - min(4vw,2.86svh))}
+  #garden nav a:last-child{--anchor:91%}
+  #garden nav a:nth-child(n+3)::after{bottom:calc(150% + 2px)}
+}
+#garden{overflow-x:clip}
+#garden .intro{z-index:3}
+#garden:has(nav a:first-child:is(:hover,:focus-visible)) .intro p{
+ text-shadow:0 0 2px #fff9eb,0 0 5px #fff9eb,0 0 9px #fff9eb;
+}
+#garden:has(nav a:first-child:is(:hover,:focus-visible)) .start-link a{
+ background:#fff5df61;color:#7d2217;
+ outline:1px solid #9d3325;outline-offset:-1px;
+ text-shadow:0 0 3px #fff6df,0 0 6px #fff6df;
+}

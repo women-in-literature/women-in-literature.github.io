@@ -1,0 +1,16 @@
+header button[data-music]{
+ display:inline-flex;align-items:center;justify-content:center;align-self:center;
+ width:32px;height:32px;flex:none;cursor:pointer;padding:0;border:0;
+ background:transparent;color:inherit;border-radius:50%;justify-self:end;
+}
+[data-music][aria-pressed=true] .cross,[data-music][aria-pressed=false] .waves{display:none}
+header button[data-music]:is(:hover,:focus-visible){background:#a6553024}
+#garden .headnav button[data-music]+button{padding-left:0;border:0}
+@media(max-width:760px){
+ .top-inner{position:relative}
+ .top-inner button[data-music]{position:absolute;top:10px;right:0}
+}
+@media(max-width:370px){
+ #garden .headnav button[data-music]{display:inline-flex;width:28px}
+ #garden .headnav button[data-music]+button{display:none}
+}
