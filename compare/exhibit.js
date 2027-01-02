@@ -124,3 +124,26 @@ sceneClose.addEventListener('click', () => {
   lastSceneButton?.focus();
 });
 
+
+// 情境问答（策展立场）
+const qaScene = document.querySelector('.qa-scene');
+if (qaScene) {
+  const qaCards = [...qaScene.querySelectorAll('.qa-card')];
+  const qaFinal = qaScene.querySelector('.qa-final');
+  for (const card of qaCards) {
+    const reply = card.querySelector('.qa-reply');
+    for (const option of card.querySelectorAll('.qa-options button')) {
+      option.addEventListener('click', () => {
+        if (card.hasAttribute('data-done')) return;
+        card.setAttribute('data-done', '');
+        option.setAttribute('aria-pressed', 'true');
+        reply.textContent = option.dataset.reply;
+        reply.hidden = false;
+        if (qaCards.every(c => c.hasAttribute('data-done'))) {
+          qaFinal.hidden = false;
+          qaFinal.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      });
+    }
+  }
+}

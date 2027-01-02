@@ -155,3 +155,29 @@ sup.fn a { text-decoration: none; color: var(--rose); padding: 0 .12em; }
 .hotspots [data-scene="plum"]{left:82%;top:30%}
 @media(max-width:660px){.hero::before{background-position:center,center,50% 52%}}
 
+
+/* —— 两种读法·续读 与 策展立场·情境问答（第四部分） —— */
+.twin-list { margin: 1rem 0 0; padding: 0 0 0 1.2rem; max-width: 54em; }
+.twin-list li { margin: .55rem 0; }
+.qa-scene { margin-top: 1.75rem; border: 1px solid #4a6354; background: #1d3a30; padding: clamp(1.1rem, 3vw, 1.8rem); }
+.qa-eyebrow { color: var(--gold); font-size: .88rem; font-weight: 700; letter-spacing: .13em; }
+.qa-scene h3 { margin-top: .35rem; color: #fcf6e8; }
+.qa-lead { color: #d9e2d4; font-size: .95rem; margin-top: .5rem; }
+.qa-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.3rem; }
+.qa-card { margin: 0; min-width: 0; padding: 1.05rem 1.1rem 1.15rem; border: 1px solid var(--line); border-top: 4px solid var(--qa, #376453); background: var(--paper-light); color: var(--ink); }
+.qa-wei { --qa: #376453; }
+.qa-du { --qa: #874c3e; }
+.qa-lin { --qa: #67526d; }
+.qa-card legend { font: 700 1rem/1.5 var(--serif); color: var(--qa); letter-spacing: .06em; padding: 0 .3rem; }
+.qa-scenario { font-size: .92rem; line-height: 1.75; }
+.qa-options { display: grid; gap: .5rem; margin-top: .8rem; }
+.qa-options button { text-align: left; border: 1px solid #8d9a87; background: transparent; border-radius: 3px; padding: .45rem .7rem; font-size: .88rem; line-height: 1.6; }
+.qa-options button:hover { box-shadow: inset 0 0 0 1px currentColor; }
+.qa-card[data-done] .qa-options button { cursor: default; opacity: .55; }
+.qa-card[data-done] .qa-options button[aria-pressed='true'] { opacity: 1; background: var(--qa); border-color: var(--qa); color: #fff8e6; }
+.qa-reply { margin-top: .8rem; font-size: .9rem; line-height: 1.75; border-left: 2px solid var(--qa); padding-left: .7rem; color: var(--muted); }
+.qa-final { margin-top: 1.3rem; border-top: 1px solid #4a6354; padding-top: 1.1rem; }
+.qa-final p { font: 700 clamp(1.02rem, 2vw, 1.18rem)/1.8 var(--serif); color: #fcf6e8; max-width: 54em; }
+@media (max-width: 760px) {
+  .qa-grid { grid-template-columns: 1fr; }
+}
